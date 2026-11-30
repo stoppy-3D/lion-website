@@ -169,6 +169,15 @@ body {
   padding: 1.25rem;
 }
 
+.coach-photo {
+  display: block;
+  width: 100%;
+  aspect-ratio: 2 / 3;
+  object-fit: cover;
+  border-radius: 4px;
+  margin-bottom: 1rem;
+}
+
 .card h3 {
   margin: 0 0 0.25rem;
 }
